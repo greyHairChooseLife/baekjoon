@@ -1,4 +1,5 @@
 
+
 ## 입력 받기
 
 
@@ -45,10 +46,24 @@ g h i
 - `arr`는 `[['a', 'b', 'c'], ['d', 'e', 'f'], ['g', 'h', 'i']]`가 됩니다.
 
 
-
-
 > [!rf]
 >
 > https://didu-story.tistory.com/451
+
+
+
+
+## 소수찾기
+
+- File Path: a.py, 14:20
+  ```python
+  def isPrime(nbr):
+      if nbr == 2:
+          return True
+      for i in range(2, nbr // 2 + 1):  # 1보다 크고 자기자신보다 작은 수들
+          if nbr % i == 0:  # 그중에 나눠떨어지는게 있으면(약수) 소수가 아니지.
+              return False
+      return True
+  ```
 
 
